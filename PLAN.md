@@ -25,7 +25,7 @@ Tests: `tests/worker/health.test.ts`
 
 ### sqlite-session-store — SQLite Session Store with Migrations
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Database opens with pragmas (busy_timeout, foreign_keys, synchronous)
