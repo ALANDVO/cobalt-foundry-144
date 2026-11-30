@@ -25,7 +25,7 @@
     {
       "id": "sqlite-session-store",
       "title": "SQLite Session Store with Migrations",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Database opens with pragmas (busy_timeout, foreign_keys, synchronous)",
         "Migration chain runs before any query by introspection",
