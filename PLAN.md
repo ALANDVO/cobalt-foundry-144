@@ -37,13 +37,17 @@ Implementation: `src/worker/store.ts`
 
 ### observer-response-pipeline — Observer Response Pipeline (plan-18)
 
-Status: planned
+Status: in_progress
 
 Acceptance:
 - Output classifier returns closed enum for all model responses
 - Policy table maps each class to preserve/confirm/abort action
 - Token budget enforced on conversation history
 - Skip sentinel (<skip_summary/>) accepted and confirmed
+
+Implementation: `src/worker/output-classifier.ts`
+
+Tests: `tests/worker/output-classifier.test.ts`
 
 ### hook-wrapper-contract — Hook Wrapper Contract (plan-17)
 
