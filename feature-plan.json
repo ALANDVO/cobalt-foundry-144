@@ -40,15 +40,19 @@
     {
       "id": "observer-response-pipeline",
       "title": "Observer Response Pipeline (plan-18)",
-      "status": "planned",
+      "status": "in_progress",
       "acceptance": [
         "Output classifier returns closed enum for all model responses",
         "Policy table maps each class to preserve/confirm/abort action",
         "Token budget enforced on conversation history",
         "Skip sentinel (<skip_summary/>) accepted and confirmed"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "src/worker/output-classifier.ts"
+      ],
+      "tests": [
+        "tests/worker/output-classifier.test.ts"
+      ]
     },
     {
       "id": "hook-wrapper-contract",
