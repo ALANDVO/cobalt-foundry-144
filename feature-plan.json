@@ -40,7 +40,7 @@
     {
       "id": "observer-response-pipeline",
       "title": "Observer Response Pipeline (plan-18)",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Output classifier returns closed enum for all model responses",
         "Policy table maps each class to preserve/confirm/abort action",

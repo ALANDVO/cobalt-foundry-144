@@ -123,6 +123,11 @@ export function classifyOutput(rawOutput: string, context?: { type?: string; tit
     return { class: 'valid', preserveBatch: false, confirmBatch: true };
   }
   
-  // 11. Default: prose (unstructured text)
+  // 11. Idle - no observations to record
+  if (/no observations? to record/i.test(output) || /nothing to record/i.test(output)) {
+    return { class: 'idle', preserveBatch: true, confirmBatch: false };
+  }
+  
+  // 12. Default: prose (unstructured text)
   return { class: 'prose', preserveBatch: true, confirmBatch: false };
 }

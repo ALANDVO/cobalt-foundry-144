@@ -37,7 +37,7 @@ Implementation: `src/worker/store.ts`
 
 ### observer-response-pipeline — Observer Response Pipeline (plan-18)
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Output classifier returns closed enum for all model responses
