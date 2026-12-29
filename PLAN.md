@@ -4,7 +4,7 @@ Each round completes one feature or repair. Future items are planned, not implem
 
 ## Current round
 
-core-worker-skeleton
+hook-wrapper-contract
 
 ## Roadmap
 
@@ -51,13 +51,17 @@ Tests: `tests/worker/output-classifier.test.ts`
 
 ### hook-wrapper-contract — Hook Wrapper Contract (plan-17)
 
-Status: planned
+Status: in_progress
 
 Acceptance:
 - Hook wrapper adds <60ms overhead on Unix, <300ms on Windows
 - Fail-open: worker unreachable returns {continue: true} exit 0
 - No login shell spawned when node on PATH
 - Stdin never touched before bun-runner
+
+Implementation: `src/worker/hook-wrapper.ts`
+
+Tests: `tests/worker/hook-wrapper-contract.test.ts`
 
 ### child-process-ownership — Child Process Ownership (plan-14)
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_feature": "core-worker-skeleton",
+  "current_feature": "hook-wrapper-contract",
   "features": [
     {
       "id": "core-worker-skeleton",
@@ -57,15 +57,19 @@
     {
       "id": "hook-wrapper-contract",
       "title": "Hook Wrapper Contract (plan-17)",
-      "status": "planned",
+      "status": "in_progress",
       "acceptance": [
         "Hook wrapper adds <60ms overhead on Unix, <300ms on Windows",
         "Fail-open: worker unreachable returns {continue: true} exit 0",
         "No login shell spawned when node on PATH",
         "Stdin never touched before bun-runner"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "src/worker/hook-wrapper.ts"
+      ],
+      "tests": [
+        "tests/worker/hook-wrapper-contract.test.ts"
+      ]
     },
     {
       "id": "child-process-ownership",
