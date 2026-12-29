@@ -1,0 +1,44 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "match": "pre-tool-use",
+        "description": "Initialize claude-mem on session start",
+        "function": "src/worker/hook-wrapper.ts",
+        "event": "SessionStart",
+        "timeout": 10000,
+        "async": true
+      }
+    ],
+    "PreToolUse": [
+      {
+        "match": "*",
+        "description": "Capture tool use for memory",
+        "function": "src/worker/hook-wrapper.ts",
+        "event": "PreToolUse",
+        "timeout": 5000,
+        "async": false
+      }
+    ],
+    "PostToolUse": [
+      {
+        "match": "*",
+        "description": "Capture tool output for memory",
+        "function": "src/worker/hook-wrapper.ts",
+        "event": "PostToolUse",
+        "timeout": 5000,
+        "async": false
+      }
+    ],
+    "Stop": [
+      {
+        "match": "*",
+        "description": "Finalize memory capture on stop",
+        "function": "src/worker/hook-wrapper.ts",
+        "event": "Stop",
+        "timeout": 10000,
+        "async": true
+      }
+    ]
+  }
+}
